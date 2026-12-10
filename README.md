@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is archived. Visit the [TypeScript wiki](https://github.com/microsoft/TypeScript/wiki) for the latest documentation.
+
 ## The TypeScript wiki
 
 > This repo is a mirror of [the TypeScript wiki](https://github.com/Microsoft/TypeScript/wiki).
